@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Typing Demo</string>
+    <string name="title">Typing Demo</string>
+    <string name="privacy_note">Text is only used to update the count on this screen. It is not saved, logged, or shared.</string>
+    <string name="input_hint">Type here…</string>
+    <string name="character_count">Characters: %1$d</string>
+    <string name="counter_accessibility">Character count</string>
+    <string name="clear">Clear text</string>
+</resources>
